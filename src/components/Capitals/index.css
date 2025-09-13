@@ -1,0 +1,56 @@
+.bg-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #a7c5eb, #fbc2eb);
+  font-family: Arial, sans-serif;
+}
+
+.card {
+  background-color: #ffffff;
+  padding: 30px 40px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+  text-align: center;
+  width: 40vw;
+}
+
+.heading {
+  font-size: 24px;
+  color: #1e293b;
+  margin-bottom: 20px;
+}
+
+.dropdown-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.dropdown {
+  padding: 8px 12px;
+  border: 2px solid #2563eb;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.dropdown:focus {
+  outline: none;
+  border-color: #1d4ed8;
+}
+
+.question {
+  font-size: 16px;
+  color: #334155;
+}
+
+.country {
+  font-size: 22px;
+  font-weight: bold;
+  color: #0f172a;
+  margin-top: 10px;
+}
